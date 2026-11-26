@@ -1,5 +1,5 @@
 [project]
-name = "llm-engineering"
+name = "AI_eng_practice"
 version = "0.1.0"
 # Intel macOS PyTorch wheels are only available through Python 3.12.
 requires-python = ">=3.11,<3.13"
